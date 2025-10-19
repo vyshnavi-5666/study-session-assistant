@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Study Session History</title>
+</head>
+<body>
+    <h2>📊 Your Study Sessions</h2>
+    <a href="/">⬅️ Back</a><br><br>
+    <ul>
+        {% for s in sessions %}
+            <li><b>{{ s.subject }}</b>: {{ s.goal }} ({{ s.timestamp.strftime('%Y-%m-%d %H:%M') }})</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
